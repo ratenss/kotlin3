@@ -4,4 +4,8 @@
     <string name="send">Отправить</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="linear_chat">LinearLayout чат</string>
+    <string name="constraint_chat">ConstraintLayout чат</string>
+    <string name="frame_viewer">Просмотрщик (FrameLayout)</string>
+    <string name="grid_chat">GridLayout чат</string>
 </resources>
