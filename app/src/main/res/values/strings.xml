@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">lab3</string>
+    <string name="app_name">LayoutLab</string>
+    <string name="type_message">Введите сообщение</string>
+    <string name="send">Отправить</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
