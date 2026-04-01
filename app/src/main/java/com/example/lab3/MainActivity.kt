@@ -1,4 +1,4 @@
-package com.example.layoutlab
+package com.example.lab3
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
